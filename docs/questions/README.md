@@ -1,5 +1,5 @@
 ---
-updated: 2026-10-29
+updated: 2026-11-05
 update_when: a decision is made, a milestone changes, a question is split, or a requirement changes
 decays: fast
 status: active
@@ -161,6 +161,11 @@ the machine is on the public internet from then.
    [the app runs on any device still receiving security updates](../guarantees/the-app-runs-on-any-device-still-receiving-security-updates.md)
    is promised against compatibility data rather than observation until this lands, and the API half
    of the floor is only partly checkable by any tool.
+11. [What keeps the dependencies and repository settings current?](what-keeps-the-dependencies-and-repository-settings-current.md)
+   — after [what runs the checks on every change?](what-runs-the-checks-on-every-change.md) and
+   [what pins the toolchain versions across machines?](what-pins-the-toolchain-versions-across-machines.md),
+   because an update nothing checks is merged on trust, and the toolchain pin is one of the things it
+   updates.
 
 ## M4 — a puzzle comes from the store
 

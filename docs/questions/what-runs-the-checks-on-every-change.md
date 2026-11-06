@@ -126,3 +126,12 @@ says what lifts it: `typescript-eslint` accepting a 7.x peer.
 is enforced today only by pnpm's default linker, and a single line in `pnpm-workspace.yaml` would
 withdraw it with nothing reporting. The check it needs is that a known transitive dependency is
 unreachable from a package that has not declared it, and this is where its runner gets decided.
+
+**Any workflow this adds must pin each action to a full commit SHA.** Since 2026-11-05 the
+repository setting that requires it is on, so a workflow using `actions/checkout@v4` fails every
+run. Dependabot can then propose new pins, which is part of
+[what keeps the dependencies and repository settings current?](what-keeps-the-dependencies-and-repository-settings-current.md).
+
+*Measured — `gh api repos/ooloth/puzzles/actions/permissions` returned `sha_pinning_required: true`,
+read 2026-11-05. That an unpinned workflow then fails is Unverified here, because no workflow has run
+in this repo.*
